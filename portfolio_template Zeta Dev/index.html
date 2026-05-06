@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- ============================================================
+       🏷️  GANTI: Ubah judul tab browser di bawah ini
+       ============================================================ -->
+  <title>Zeta Dev – Modern Portfolio Template</title>
+
+  <!-- Fonts: Cormorant (display mewah) + DM Sans (body bersih) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header class="navbar" id="navbar">
+  <!-- 🏷️ GANTI: Ubah nama brand di bawah ini -->
+  <a href="#home" class="brand">Zeta Dev<span class="brand-dot">.</span></a>
+
+  <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button id="toggleTheme" class="theme-btn" aria-label="Toggle theme">
+      <span class="theme-icon">◐</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mob-link">Home</a>
+    <a href="#about" class="mob-link">About</a>
+    <a href="#work" class="mob-link">Work</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+</header>
+
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section id="home" class="hero">
+
+  <div class="hero-noise"></div>
+  <div class="hero-lines"></div>
+
+  <div class="hero-content">
+    <!-- 🏷️ GANTI: Ubah teks tagline kecil di bawah ini -->
+    <p class="hero-eyebrow reveal">Build a clean portfolio in minutes</p>
+
+    <!-- 🏷️ GANTI: Ubah headline utama di bawah ini (bisa 1–3 kata dramatis) -->
+    <h1 class="hero-title reveal">
+      <span class="line">Crafting</span>
+      <span class="line italic">Digital</span>
+      <span class="line">Experiences</span>
+    </h1>
+
+    <!-- 🏷️ GANTI: Ubah kalimat deskripsi singkat di bawah ini -->
+    <p class="hero-sub reveal">
+      I design and build modern web interfaces<br>that are clean, fast, and memorable.
+    </p>
+
+    <div class="hero-cta reveal">
+      <a href="#work" class="btn-primary">View Work</a>
+      <a href="#contact" class="btn-ghost">Let's Talk</a>
+    </div>
+  </div>
+
+  <!-- Dekorasi angka tahun — opsional -->
+  <!-- 🏷️ GANTI: Ubah tahun di bawah ini -->
+  <span class="hero-year">© 2025</span>
+
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     ABOUT SECTION
+     ============================================================ -->
+<section id="about" class="about-section">
+  <div class="about-label reveal">— About</div>
+
+  <div class="about-grid">
+    <!-- Kolom teks kiri -->
+    <div class="about-text">
+      <!-- 🏷️ GANTI: Ubah headline about di bawah ini -->
+      <h2 class="section-title reveal">
+        Turning ideas<br><em>into reality</em>
+      </h2>
+
+      <!-- 🏷️ GANTI: Ubah paragraf bio di bawah ini -->
+      <p class="about-body reveal">
+        Hi, I'm <strong>Zeta Dev</strong> — a frontend developer based in Indonesia
+        with a passion for creating refined digital products. I specialize in
+        building beautiful, performant interfaces using modern web technologies.
+      </p>
+
+      <!-- 🏷️ GANTI: Tambah / kurangi / ganti skill di bawah ini -->
+      <ul class="skills-list reveal">
+        <li>HTML · CSS · JavaScript</li>
+        <li>React · Next.js</li>
+        <li>UI/UX Design · Figma</li>
+        <li>Responsive & Mobile-first</li>
+      </ul>
+    </div>
+
+    <!-- Kolom stats kanan -->
+    <div class="about-stats reveal">
+      <!-- 🏷️ GANTI: Ubah angka dan label stat di bawah ini -->
+      <div class="stat">
+        <span class="stat-num">3+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">20+</span>
+        <span class="stat-label">Projects Delivered</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Client Satisfaction</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     WORK / PROJECTS SECTION
+     ============================================================ -->
+<section id="work" class="work-section">
+  <div class="work-header">
+    <div class="about-label reveal">— Selected Work</div>
+    <!-- 🏷️ GANTI: Ubah subheading section project di bawah ini -->
+    <h2 class="section-title reveal">Recent <em>Projects</em></h2>
+  </div>
+
+  <div class="projects-list">
+
+    <!-- ============================================================
+         PROJECT 1
+         🏷️ GANTI: Isi detail proyek pertama di bawah ini
+         ============================================================ -->
+    <article class="project-item reveal">
+      <div class="project-meta">
+        <span class="project-num">01</span>
+        <!-- 🏷️ GANTI: Nama proyek -->
+        <span class="project-tag">Mobile App</span>
+      </div>
+      <div class="project-info">
+        <!-- 🏷️ GANTI: Judul proyek -->
+        <h3 class="project-title">Money Tracker</h3>
+        <!-- 🏷️ GANTI: Deskripsi singkat proyek -->
+        <p class="project-desc">A simple, elegant personal finance app to track daily income and expenses with clean data visualizations.</p>
+      </div>
+      <div class="project-links">
+        <!-- 🏷️ GANTI: Ganti href="#" dengan link demo / github asli -->
+        <a href="#" class="project-link">Live Demo ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+      <!-- 🏷️ GANTI: Ganti src dengan path gambar screenshot proyek -->
+      <!-- Contoh: src="assets/images/money-tracker.png" -->
+      <!-- Hapus tag <img> ini jika tidak ada gambar -->
+      <!-- <img class="project-img" src="assets/images/project1.png" alt="Money Tracker screenshot"> -->
+    </article>
+
+    <!-- ============================================================
+         PROJECT 2
+         🏷️ GANTI: Isi detail proyek kedua di bawah ini
+         ============================================================ -->
+    <article class="project-item reveal">
+      <div class="project-meta">
+        <span class="project-num">02</span>
+        <!-- 🏷️ GANTI: Kategori proyek (misal: Mobile App, Landing Page, dsb.) -->
+        <span class="project-tag">Template</span>
+      </div>
+      <div class="project-info">
+        <!-- 🏷️ GANTI: Judul proyek -->
+        <h3 class="project-title">Portfolio UI</h3>
+        <!-- 🏷️ GANTI: Deskripsi singkat proyek -->
+        <p class="project-desc">A luxury, editorial-style portfolio template built for creative professionals who want to stand out.</p>
+      </div>
+      <div class="project-links">
+        <!-- 🏷️ GANTI: Ganti href="#" dengan link demo / github asli -->
+        <a href="#" class="project-link">Live Demo ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+    </article>
+
+    <!-- ============================================================
+         PROJECT 3
+         🏷️ GANTI: Isi detail proyek ketiga di bawah ini
+         ATAU hapus seluruh blok <article> ini jika hanya 2 proyek
+         ============================================================ -->
+    <article class="project-item reveal">
+      <div class="project-meta">
+        <span class="project-num">03</span>
+        <!-- 🏷️ GANTI: Kategori proyek -->
+        <span class="project-tag">E-Commerce</span>
+      </div>
+      <div class="project-info">
+        <!-- 🏷️ GANTI: Judul proyek -->
+        <h3 class="project-title">Storefront</h3>
+        <!-- 🏷️ GANTI: Deskripsi singkat proyek -->
+        <p class="project-desc">A minimal, high-conversion online store UI with smooth product browsing and checkout experience.</p>
+      </div>
+      <div class="project-links">
+        <!-- 🏷️ GANTI: Ganti href="#" dengan link demo / github asli -->
+        <a href="#" class="project-link">Live Demo ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+    </article>
+
+    <!-- ============================================================
+         TAMBAH PROJECT BARU: Copy blok <article> di atas dan paste di sini
+         Ganti nomor (04, 05, dst.) dan isi kontennya
+         ============================================================ -->
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     CONTACT SECTION
+     ============================================================ -->
+<section id="contact" class="contact-section">
+  <div class="contact-inner">
+    <div class="about-label reveal">— Get In Touch</div>
+    <!-- 🏷️ GANTI: Ubah kalimat CTA contact di bawah ini -->
+    <h2 class="contact-title reveal">
+      Have a project<br>in mind? <em>Let's talk.</em>
+    </h2>
+
+    <!-- 🏷️ GANTI: Ganti dengan email asli kamu -->
+    <a href="mailto:example@mail.com" class="contact-email reveal">example@mail.com</a>
+
+    <div class="contact-socials reveal">
+      <!-- 🏷️ GANTI: Ganti href="#" dengan link sosmed asli kamu -->
+      <!-- Hapus <a> yang tidak dipakai -->
+      <a href="#" class="social-link">LinkedIn ↗</a>
+      <a href="#" class="social-link">GitHub ↗</a>
+      <a href="#" class="social-link">Dribbble ↗</a>
+      <!-- 🏷️ TAMBAH sosmed lain di sini jika perlu -->
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer">
+  <!-- 🏷️ GANTI: Ubah nama di footer -->
+  <span>© 2025 Zeta Dev. All rights reserved.</span>
+  <span class="footer-made">Designed & Built with ♥</span>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
